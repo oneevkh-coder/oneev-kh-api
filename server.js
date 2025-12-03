@@ -21,6 +21,16 @@ app.get('/api/health', (req, res) => {
   });
 });
 
+
+app.get('/api/health-2', (req, res) => {
+  res.json({ 
+    status: 'healthy sss',
+    uptime: process.uptime(),
+    timestamp: new Date()
+  });
+});
+
+
 // Test POST endpoint
 app.post('/api/test', (req, res) => {
   res.json({ 
